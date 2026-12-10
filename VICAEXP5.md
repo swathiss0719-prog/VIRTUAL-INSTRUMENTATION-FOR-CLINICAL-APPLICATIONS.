@@ -36,7 +36,7 @@ To sort even numbers from a given set of numbers using a WHILE loop in an array 
 
 ## Output
 
-<img width="1920" height="1200" alt="VICAEXP5" src="https://github.com/user-attachments/assets/fc9c1927-7a71-44c1-b334-ba09e535ecd7" />
+<img width="1917" height="1197" alt="image" src="https://github.com/user-attachments/assets/a37c4d86-3d1b-4ddd-8ddd-6dc0acd4bb11" />
 
 ##  Result
 
