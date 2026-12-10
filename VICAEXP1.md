@@ -40,9 +40,8 @@ To perform basic arithmetic operations (Addition, Subtraction, Multiplication, D
 
 ##  Output
 
-<img width="1920" height="1200" alt="VICAEXP1" src="https://github.com/user-attachments/assets/abc66b7b-79c6-44ca-82bb-8bba8091c42a" />
+<img width="1916" height="1196" alt="image" src="https://github.com/user-attachments/assets/056793a5-99b9-49e4-a530-146e0b233cb5" />
 
 ##  Result
 
 The LabVIEW VI was successfully created. Basic arithmetic operations were performed on two numeric inputs and the results were displayed using numeric indicators on the Front Panel.
-
