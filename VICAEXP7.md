@@ -61,8 +61,12 @@ Final Front Panel:
 
 
 Final Block Diagram:
-<img width="1698" height="938" alt="image" src="https://github.com/user-attachments/assets/a699db72-3440-4514-b7de-223a5b96199a" />
+
+<img width="857" height="518" alt="image" src="https://github.com/user-attachments/assets/1de1e30b-2011-4f42-a280-cdfda4583485" />
+
 Final Front Panel:
-<img width="1850" height="756" alt="image" src="https://github.com/user-attachments/assets/36cb221f-01c1-431a-900c-d7bf3b4e8418" />
+
+<img width="912" height="458" alt="image" src="https://github.com/user-attachments/assets/675d09df-834a-460a-9d10-e184f3a4890d" />
+
 
 Result: Thus the raw ECG signal (0-40Hz) was acquired and its FFT was obtained. Power line interference occurred at 50Hz.
