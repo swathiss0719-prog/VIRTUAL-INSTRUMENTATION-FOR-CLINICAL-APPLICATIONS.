@@ -82,7 +82,7 @@ To perform Boolean operations (AND, OR, XOR, NOT, NAND) using LabVIEW.
 
 ##  Output
 
-<img width="1920" height="1200" alt="VICAEXP2" src="https://github.com/user-attachments/assets/0f0a9137-eaef-4cba-97a2-b2078483949e" />
+<img width="1916" height="1198" alt="image" src="https://github.com/user-attachments/assets/a076a7c4-f902-43ae-ab6f-79c6197df86c" />
 
 ##  Result
 
