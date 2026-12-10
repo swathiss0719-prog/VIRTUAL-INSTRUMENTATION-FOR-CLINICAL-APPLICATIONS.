@@ -37,10 +37,9 @@ To find the sum of 'n' natural numbers using a WHILE loop in LabVIEW.
 
 ## Output
 
-<img width="1920" height="1200" alt="VICAEXP4" src="https://github.com/user-attachments/assets/b8b27240-86b6-4123-9f64-0f4fe2ec642c" />
+<img width="1917" height="1198" alt="image" src="https://github.com/user-attachments/assets/d420b2f6-5fd1-4ccb-9a35-800fef064f1e" />
+
 
 ##  Result
 
 Thus the sum of 'n' natural numbers using WHILE loop was successfully performed in LabVIEW.
-
-
